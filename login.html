@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Login - PowerHouse</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<!-- GOOGLE FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+<div class="logo">
+🏋 PowerHouse
+</div>
+
+<nav>
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="store.html">Store</a></li>
+<li><a href="membership.html">Membership</a></li>
+
+<li>
+<a href="cart.html">
+🛒 Cart (<span id="cart-count">0</span>)
+</a>
+</li>
+
+<li>
+<a href="login.html" class="active">
+Login
+</a>
+</li>
+
+</ul>
+</nav>
+
+</header>
+
+<!-- HERO SECTION -->
+<section class="login-hero">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<h1>Welcome Back</h1>
+
+<p>
+Login to access your PowerHouse fitness account.
+</p>
+
+</div>
+
+</section>
+
+<!-- LOGIN SECTION -->
+<section class="section">
+
+<div class="login-container">
+
+<!-- LEFT SIDE -->
+<div class="login-info">
+
+<h2>Why Join PowerHouse?</h2>
+
+<div class="info-card">
+
+<h3>
+💪 Expert Trainers
+</h3>
+
+<p>
+Train with certified professionals and achieve your goals faster.
+</p>
+
+</div>
+
+<div class="info-card">
+
+<h3>
+🔥 Premium Workouts
+</h3>
+
+<p>
+Access advanced workout plans and fitness programs.
+</p>
+
+</div>
+
+<div class="info-card">
+
+<h3>
+🏋 Modern Equipment
+</h3>
+
+<p>
+Experience high-quality gym equipment and training environment.
+</p>
+
+</div>
+
+</div>
+
+<!-- RIGHT SIDE -->
+<div class="login-box">
+
+<h2 id="formTitle">
+Login Account
+</h2>
+
+<!-- USERNAME -->
+<div class="input-group">
+
+<label>Username</label>
+
+<input
+id="username"
+placeholder="Enter Username">
+
+</div>
+
+<!-- PASSWORD -->
+<div class="input-group">
+
+<label>Password</label>
+
+<input
+id="password"
+type="password"
+placeholder="Enter Password">
+
+</div>
+
+<!-- CONFIRM PASSWORD -->
+<div class="input-group" id="confirmBox" style="display:none;">
+
+<label>Confirm Password</label>
+
+<input
+id="confirmPassword"
+type="password"
+placeholder="Confirm Password">
+
+</div>
+
+<!-- FORGOT USERNAME -->
+<div class="input-group" id="forgotBox" style="display:none;">
+
+<label>Recovery Username</label>
+
+<input
+id="forgotUsername"
+placeholder="Enter Username">
+
+</div>
+
+<!-- BUTTONS -->
+<div class="login-buttons">
+
+<button class="btn" onclick="register()">
+
+Register
+
+</button>
+
+<button class="btn secondary-btn" onclick="login()">
+
+Login
+
+</button>
+
+</div>
+
+<!-- LINKS -->
+<div class="login-links">
+
+<p onclick="showForgot()" class="link">
+
+Forgot Password?
+
+</p>
+
+<p onclick="showRegister()" class="link">
+
+Create New Account
+
+</p>
+
+<p onclick="showLogin()" class="link" id="backToLogin" style="display:none;">
+
+Back To Login
+
+</p>
+
+</div>
+
+<!-- MESSAGE -->
+<p id="loginMsg"></p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FITNESS MOTIVATION -->
+<section class="motivation-section">
+
+<h2>
+“Success starts with self-discipline.”
+</h2>
+
+<p>
+Join thousands of members transforming their lives with PowerHouse.
+</p>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+<p>
+© 2026 PowerHouse Fitness Studio | All Rights Reserved
+</p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+<script src="js/script.js"></script>
+
+<script>
+
+
+
+/* SHOW REGISTER */
+
+function showRegister(){
+
+document.getElementById("confirmBox").style.display = "block";
+
+document.getElementById("forgotBox").style.display = "none";
+
+document.getElementById("backToLogin").style.display = "block";
+
+document.getElementById("formTitle").innerHTML = "Create Account";
+
+}
+
+/* SHOW FORGOT */
+
+function showForgot(){
+
+document.getElementById("forgotBox").style.display = "block";
+
+document.getElementById("confirmBox").style.display = "none";
+
+document.getElementById("backToLogin").style.display = "block";
+
+document.getElementById("formTitle").innerHTML = "Recover Password";
+
+}
+
+/* SHOW LOGIN */
+
+function showLogin(){
+
+document.getElementById("confirmBox").style.display = "none";
+
+document.getElementById("forgotBox").style.display = "none";
+
+document.getElementById("backToLogin").style.display = "none";
+
+document.getElementById("formTitle").innerHTML = "Login Account";
+
+}
+
+</script>
+
+</body>
+</html>

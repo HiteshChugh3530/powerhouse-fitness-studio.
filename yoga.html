@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Yoga Program - PowerHouse</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<!-- GOOGLE FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+<div class="logo">
+🧘 PowerHouse
+</div>
+
+<nav>
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+
+<li>
+<a href="programs.html" class="active">
+Programs
+</a>
+</li>
+
+<li><a href="trainers.html">Trainers</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="membership.html">Membership</a></li>
+<li><a href="bmi.html">BMI</a></li>
+<li><a href="store.html">Store</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+<li>
+<a href="cart.html">
+🛒 Cart (<span id="cart-count">0</span>)
+</a>
+</li>
+
+</ul>
+</nav>
+
+</header>
+
+<!-- HERO SECTION -->
+<section class="program-hero yoga-hero">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<h1>Yoga & Flexibility</h1>
+
+<p>
+Relax your mind, improve flexibility and maintain inner balance naturally.
+</p>
+
+<a href="#join-section" class="btn">
+
+Join Program
+
+</a>
+
+</div>
+
+</section>
+
+<!-- MAIN PROGRAM SECTION -->
+<section class="section">
+
+<div class="program-container">
+
+<!-- IMAGE -->
+<div class="program-image">
+
+<img 
+src="https://images.unsplash.com/photo-1554284126-aa88f22d8b74"
+alt="Yoga Program">
+
+</div>
+
+<!-- DETAILS -->
+<div class="program-details">
+
+<h2>About This Program</h2>
+
+<p>
+The PowerHouse Yoga Program is designed to improve flexibility,
+body posture, breathing control and mental wellness.
+Our guided yoga sessions help reduce stress and improve overall health.
+</p>
+
+<!-- FEATURES -->
+<div class="program-features">
+
+<div class="feature-box">
+🧘 Yoga Practice
+</div>
+
+<div class="feature-box">
+🌿 Stress Relief
+</div>
+
+<div class="feature-box">
+💨 Breathing Control
+</div>
+
+<div class="feature-box">
+⚖ Balance Training
+</div>
+
+</div>
+
+<h3>Program Includes</h3>
+
+<ul class="program-list">
+
+<li>Yoga poses and stretching exercises</li>
+
+<li>Flexibility and balance training</li>
+
+<li>Breathing and meditation techniques</li>
+
+<li>Stress relief sessions</li>
+
+<li>Professional trainer guidance</li>
+
+<li>Relaxation and mindfulness practice</li>
+
+</ul>
+
+<!-- PRICE -->
+<div class="price-box">
+
+<h2>
+₹1800 / Month
+</h2>
+
+<p>
+Includes guided yoga and meditation sessions.
+</p>
+
+</div>
+
+<button class="btn" onclick="joinProgram()">
+
+Join This Program
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- BENEFITS SECTION -->
+<section class="section benefits-section">
+
+<h2 class="section-title">
+Benefits of Yoga
+</h2>
+
+<div class="card-container">
+
+<!-- BENEFIT 1 -->
+<div class="benefit-card">
+
+<div class="benefit-icon">
+🧘
+</div>
+
+<h3>Improve Flexibility</h3>
+
+<p>
+Increase body flexibility and improve posture naturally.
+</p>
+
+</div>
+
+<!-- BENEFIT 2 -->
+<div class="benefit-card">
+
+<div class="benefit-icon">
+🌿
+</div>
+
+<h3>Reduce Stress</h3>
+
+<p>
+Meditation and breathing exercises help calm the mind.
+</p>
+
+</div>
+
+<!-- BENEFIT 3 -->
+<div class="benefit-card">
+
+<div class="benefit-icon">
+❤️
+</div>
+
+<h3>Better Health</h3>
+
+<p>
+Improve body balance, breathing and overall wellness.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- YOGA TYPES -->
+<section class="section">
+
+<h2 class="section-title">
+Popular Yoga Sessions
+</h2>
+
+<div class="card-container">
+
+<!-- SESSION 1 -->
+<div class="exercise-card">
+
+<img 
+src="https://images.unsplash.com/photo-1506126613408-eca07ce68773"
+alt="Meditation">
+
+<h3>Meditation Yoga</h3>
+
+<p>
+Relax your mind and improve concentration.
+</p>
+
+</div>
+
+<!-- SESSION 2 -->
+<div class="exercise-card">
+
+<img 
+src="https://images.unsplash.com/photo-1518611012118-696072aa579a"
+alt="Stretching">
+
+<h3>Stretching Yoga</h3>
+
+<p>
+Improve flexibility and reduce muscle stiffness.
+</p>
+
+</div>
+
+<!-- SESSION 3 -->
+<div class="exercise-card">
+
+<img 
+src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b"
+alt="Balance Yoga">
+
+<h3>Balance Training</h3>
+
+<p>
+Enhance stability, posture and body coordination.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TRAINERS -->
+<section class="section">
+
+<h2 class="section-title">
+Yoga Trainers
+</h2>
+
+<div class="card-container">
+
+<div class="trainer-card">
+
+<img 
+src="https://images.unsplash.com/photo-1594737625785-a6cbdabd333c"
+alt="Trainer">
+
+<h3>Anjali Verma</h3>
+
+<p>Yoga Instructor</p>
+
+</div>
+
+<div class="trainer-card">
+
+<img 
+src="https://images.unsplash.com/photo-1517841905240-472988babdf9"
+alt="Trainer">
+
+<h3>Priya Sharma</h3>
+
+<p>Meditation Coach</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- JOIN SECTION -->
+<section class="join-section" id="join-section">
+
+<h2>
+Start Your Wellness Journey Today
+</h2>
+
+<p>
+Join our Yoga Program and improve your body and mind naturally.
+</p>
+
+<a href="membership.html" class="btn">
+
+Join Membership
+
+</a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+<p>
+© 2026 PowerHouse Fitness Studio | All Rights Reserved
+</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

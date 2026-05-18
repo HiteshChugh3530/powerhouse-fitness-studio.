@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Membership - PowerHouse</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<!-- GOOGLE FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+<div class="logo">
+🏋 PowerHouse
+</div>
+
+<nav>
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="programs.html">Programs</a></li>
+<li><a href="trainers.html">Trainers</a></li>
+
+<li>
+<a href="membership.html" class="active">
+Membership
+</a>
+</li>
+
+<li><a href="bmi.html">BMI</a></li>
+<li><a href="store.html">Store</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+<li>
+<a href="cart.html">
+🛒 Cart (<span id="cart-count">0</span>)
+</a>
+</li>
+
+<li><a href="login.html">Login</a></li>
+
+</ul>
+</nav>
+
+</header>
+
+<!-- HERO SECTION -->
+<section class="membership-hero">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<h1>Membership Plans</h1>
+
+<p>
+Choose the perfect fitness plan and start your transformation journey.
+</p>
+
+</div>
+
+</section>
+
+<!-- MEMBERSHIP SECTION -->
+<section class="section">
+
+<h2 class="section-title">
+Choose Your Plan
+</h2>
+
+<p class="subtitle">
+Flexible plans designed for every fitness goal.
+</p>
+
+<!-- WELCOME USER -->
+<h3 id="welcomeUser" class="welcome-text"></h3>
+
+<p id="selectedPlanMsg" class="selected-plan-text"></p>
+
+<div class="card-container">
+
+<!-- BASIC PLAN -->
+<div class="membership-card">
+
+<div class="plan-badge">
+Beginner
+</div>
+
+<img 
+src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438"
+alt="Basic Plan">
+
+<h3>Basic Plan</h3>
+
+<p class="price">
+₹1200 / Month
+</p>
+
+<ul class="plan-features">
+
+<li>✔ Gym Access</li>
+<li>✔ Basic Trainer Help</li>
+<li>✔ Locker Facility</li>
+<li>✔ Free Fitness Assessment</li>
+
+</ul>
+
+<button onclick="showPlan('basic')" class="btn secondary-btn">
+
+View Details
+
+</button>
+
+<button onclick="choosePlan('Basic')" class="btn">
+
+Choose Plan
+
+</button>
+
+</div>
+
+<!-- STANDARD PLAN -->
+<div class="membership-card popular-plan">
+
+<div class="popular-tag">
+Most Popular
+</div>
+
+<img 
+src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b"
+alt="Standard Plan">
+
+<h3>Standard Plan</h3>
+
+<p class="price">
+₹2200 / Month
+</p>
+
+<ul class="plan-features">
+
+<li>✔ Full Gym Access</li>
+<li>✔ Workout Plans</li>
+<li>✔ Trainer Support</li>
+<li>✔ Diet Guidance</li>
+
+</ul>
+
+<button onclick="showPlan('standard')" class="btn secondary-btn">
+
+View Details
+
+</button>
+
+<button onclick="choosePlan('Standard')" class="btn">
+
+Choose Plan
+
+</button>
+
+</div>
+
+<!-- PREMIUM PLAN -->
+<div class="membership-card premium-plan">
+
+<div class="plan-badge premium-badge">
+Premium
+</div>
+
+<img 
+src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48"
+alt="Premium Plan">
+
+<h3>Premium Plan</h3>
+
+<p class="price">
+₹3500 / Month
+</p>
+
+<ul class="plan-features">
+
+<li>✔ Personal Trainer</li>
+<li>✔ Diet Plan</li>
+<li>✔ Priority Access</li>
+<li>✔ Body Transformation Program</li>
+
+</ul>
+
+<button onclick="showPlan('premium')" class="btn secondary-btn">
+
+View Details
+
+</button>
+
+<button onclick="choosePlan('Premium')" class="btn">
+
+Choose Plan
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- BENEFITS SECTION -->
+<section class="section benefits-section">
+
+<h2 class="section-title">
+Membership Benefits
+</h2>
+
+<div class="card-container">
+
+<div class="benefit-card">
+
+<div class="benefit-icon">
+💪
+</div>
+
+<h3>Expert Trainers</h3>
+
+<p>
+Professional trainers to guide your workouts and fitness goals.
+</p>
+
+</div>
+
+<div class="benefit-card">
+
+<div class="benefit-icon">
+🥗
+</div>
+
+<h3>Diet Guidance</h3>
+
+<p>
+Healthy meal and nutrition plans for better transformation.
+</p>
+
+</div>
+
+<div class="benefit-card">
+
+<div class="benefit-icon">
+🏋
+</div>
+
+<h3>Modern Equipment</h3>
+
+<p>
+Access advanced gym machines and premium workout space.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- MODAL -->
+<div id="planModal" class="modal" style="display:none;">
+
+<div class="modal-content">
+
+<span 
+class="close"
+onclick="closeModal()">
+
+&times;
+
+</span>
+
+<h2 id="planTitle"></h2>
+
+<p id="planDesc"></p>
+
+<ul id="planList"></ul>
+
+</div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+
+<p>
+© 2026 PowerHouse Fitness Studio | All Rights Reserved
+</p>
+
+</footer>
+
+<!-- SCRIPT -->
+<script src="js/script.js"></script>
+
+<script>
+
+/* SHOW SELECTED PLAN */
+
+let selected = localStorage.getItem("plan");
+
+if(selected){
+
+document.getElementById("selectedPlanMsg").innerText =
+"You selected " + selected + " Plan 🎉";
+
+}
+
+/* PLAN DETAILS MODAL */
+
+function showPlan(type){
+
+let title = document.getElementById("planTitle");
+
+let desc = document.getElementById("planDesc");
+
+let list = document.getElementById("planList");
+
+list.innerHTML = "";
+
+/* BASIC */
+
+if(type === "basic"){
+
+title.innerText = "Basic Plan";
+
+desc.innerText = "Perfect plan for beginners.";
+
+list.innerHTML = `
+
+<li>Gym access</li>
+
+<li>Basic trainer help</li>
+
+<li>Locker facility</li>
+
+<li>Fitness assessment</li>
+
+`;
+
+}
+
+/* STANDARD */
+
+else if(type === "standard"){
+
+title.innerText = "Standard Plan";
+
+desc.innerText = "Ideal for regular fitness members.";
+
+list.innerHTML = `
+
+<li>Full gym access</li>
+
+<li>Workout plans</li>
+
+<li>Trainer support</li>
+
+<li>Diet guidance</li>
+
+`;
+
+}
+
+/* PREMIUM */
+
+else{
+
+title.innerText = "Premium Plan";
+
+desc.innerText = "Advanced transformation membership.";
+
+list.innerHTML = `
+
+<li>Personal trainer</li>
+
+<li>Diet plan</li>
+
+<li>Priority access</li>
+
+<li>Transformation coaching</li>
+
+`;
+
+}
+
+/* OPEN MODAL */
+
+document.getElementById("planModal").style.display = "flex";
+
+}
+
+/* CLOSE MODAL */
+
+function closeModal(){
+
+document.getElementById("planModal").style.display = "none";
+
+}
+
+/* USER SYSTEM */
+
+let user = localStorage.getItem("currentUser");
+
+if(user){
+
+document.getElementById("welcomeUser").innerText =
+"Welcome, " + user + " 🎉";
+
+}
+
+/* LOGIN PROTECTION */
+
+let loggedIn = sessionStorage.getItem("loggedIn");
+
+if(loggedIn !== "true"){
+
+alert("Please login first!");
+
+window.location.href = "login.html";
+
+}
+
+</script>
+
+</body>
+</html>

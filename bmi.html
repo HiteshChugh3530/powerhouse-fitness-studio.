@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BMI Calculator - PowerHouse</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<!-- GOOGLE FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+<div class="logo">
+🏋 PowerHouse
+</div>
+
+<nav>
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="programs.html">Programs</a></li>
+<li><a href="trainers.html">Trainers</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="membership.html">Membership</a></li>
+
+<li>
+<a href="bmi.html" class="active">
+BMI
+</a>
+</li>
+
+<li><a href="store.html">Store</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+<li>
+<a href="cart.html">
+🛒 Cart (<span id="cart-count">0</span>)
+</a>
+</li>
+
+<li><a href="login.html">Login</a></li>
+
+</ul>
+</nav>
+
+</header>
+
+<!-- HERO SECTION -->
+<section class="bmi-hero">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<h1>BMI Calculator</h1>
+
+<p>
+Check your Body Mass Index and track your fitness level instantly.
+</p>
+
+</div>
+
+</section>
+
+<!-- BMI SECTION -->
+<section class="section">
+
+<div class="bmi-container">
+
+<!-- LEFT SIDE -->
+<div class="bmi-info">
+
+<h2>What is BMI?</h2>
+
+<p>
+BMI (Body Mass Index) is a simple calculation using your height
+and weight to estimate body fat and fitness condition.
+</p>
+
+<div class="bmi-status-list">
+
+<div class="status-item">
+<span>Underweight</span>
+<p>Below 18.5</p>
+</div>
+
+<div class="status-item">
+<span>Normal</span>
+<p>18.5 - 24.9</p>
+</div>
+
+<div class="status-item">
+<span>Overweight</span>
+<p>25 - 29.9</p>
+</div>
+
+<div class="status-item">
+<span>Obese</span>
+<p>30 and above</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- RIGHT SIDE -->
+<div class="bmi-box">
+
+<h2>Calculate Your BMI</h2>
+
+<div class="input-group">
+
+<label>Height (cm)</label>
+
+<input 
+type="number"
+id="height"
+placeholder="Enter your height">
+
+</div>
+
+<div class="input-group">
+
+<label>Weight (kg)</label>
+
+<input
+type="number"
+id="weight"
+placeholder="Enter your weight">
+
+</div>
+
+<button class="btn" onclick="calculateBMI()">
+
+Calculate BMI
+
+</button>
+
+<!-- RESULT -->
+<div class="result-box">
+
+<h3 id="result">
+Your BMI: --
+</h3>
+
+<h4 id="status">
+--
+</h4>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FITNESS TIPS -->
+<section class="section tips-section">
+
+<h2 class="section-title">
+Fitness Tips
+</h2>
+
+<div class="card-container">
+
+<!-- TIP 1 -->
+<div class="card tip-card">
+
+<div class="tip-icon">
+🥗
+</div>
+
+<h3>Healthy Diet</h3>
+
+<p>
+Eat balanced meals rich in protein, vitamins and minerals.
+</p>
+
+</div>
+
+<!-- TIP 2 -->
+<div class="card tip-card">
+
+<div class="tip-icon">
+🏃
+</div>
+
+<h3>Regular Exercise</h3>
+
+<p>
+Workout consistently to improve strength and endurance.
+</p>
+
+</div>
+
+<!-- TIP 3 -->
+<div class="card tip-card">
+
+<div class="tip-icon">
+💧
+</div>
+
+<h3>Stay Hydrated</h3>
+
+<p>
+Drink enough water daily for better health and recovery.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- MOTIVATION SECTION -->
+<section class="motivation-section">
+
+<h2>
+“Your body can stand almost anything.
+It’s your mind that you have to convince.”
+</h2>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+<p>
+© 2026 PowerHouse Fitness Studio | All Rights Reserved
+</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
